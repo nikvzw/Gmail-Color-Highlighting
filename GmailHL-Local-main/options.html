@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gmail Row Highlighter - Settings</title>
+  <link rel="stylesheet" href="stylesheets/options.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Gmail Row Highlighter (Local)</h1>
+      <p class="subtitle">Configure your email highlighting preferences</p>
+    </header>
+
+    <div class="notification" id="notification" style="display: none;">
+      <span id="notification-text"></span>
+      <button class="close-btn" onclick="hideNotification()">&times;</button>
+    </div>
+
+    <section class="settings-section">
+      <div class="section-header">
+        <h2>Extension Status</h2>
+      </div>
+      <div class="setting-row">
+        <label class="toggle-label">
+          <span>Enable Email Highlighting</span>
+          <label class="switch">
+            <input type="checkbox" id="enabled" checked>
+            <span class="slider"></span>
+          </label>
+        </label>
+      </div>
+    </section>
+
+    <section class="settings-section">
+      <div class="section-header">
+        <h2>Basic Highlight Colors</h2>
+      </div>
+      
+      <div class="setting-row">
+        <label class="toggle-label">
+          <span>Unread Emails</span>
+          <label class="switch">
+            <input type="checkbox" id="unread-enabled" checked>
+            <span class="slider"></span>
+          </label>
+        </label>
+        <input type="color" id="unread-color" value="#f4f7f7">
+      </div>
+
+      <div class="setting-row">
+        <label class="toggle-label">
+          <span>Mouse Hover</span>
+          <label class="switch">
+            <input type="checkbox" id="mouseover-enabled" checked>
+            <span class="slider"></span>
+          </label>
+        </label>
+        <input type="color" id="mouseover-color" value="#f4f7f7">
+      </div>
+
+      <div class="setting-row">
+        <label class="toggle-label">
+          <span>Selected Email</span>
+          <label class="switch">
+            <input type="checkbox" id="selected-enabled" checked>
+            <span class="slider"></span>
+          </label>
+        </label>
+        <input type="color" id="selected-color" value="#c2dbff">
+      </div>
+    </section>
+
+    <section class="settings-section">
+      <div class="section-header">
+        <h2>Recipient-Based Highlighting</h2>
+      </div>
+      
+      <div class="setting-row">
+        <label class="toggle-label">
+          <span>To: Me</span>
+          <label class="switch">
+            <input type="checkbox" id="to-enabled" checked>
+            <span class="slider"></span>
+          </label>
+        </label>
+        <input type="color" id="to-color" value="#e3f2fd">
+      </div>
+
+      <div class="setting-row">
+        <label class="toggle-label">
+          <span>Cc: Me</span>
+          <label class="switch">
+            <input type="checkbox" id="cc-enabled" checked>
+            <span class="slider"></span>
+          </label>
+        </label>
+        <input type="color" id="cc-color" value="#fff3e0">
+      </div>
+
+      <div class="setting-row">
+        <label class="toggle-label">
+          <span>Bcc: Me</span>
+          <label class="switch">
+            <input type="checkbox" id="bcc-enabled" checked>
+            <span class="slider"></span>
+          </label>
+        </label>
+        <input type="color" id="bcc-color" value="#f3e5f5">
+      </div>
+    </section>
+
+    <section class="settings-section">
+      <div class="section-header">
+        <h2>Domain-Based Highlighting</h2>
+        <p class="section-description">Highlight emails from specific domains</p>
+      </div>
+      
+      <div id="domain-list" class="rule-list"></div>
+      
+      <div class="add-rule-form">
+        <input type="text" id="new-domain" placeholder="example.com" class="rule-input">
+        <input type="color" id="new-domain-color" value="#e8f5e9" class="color-input">
+        <button id="add-domain-btn" class="btn btn-primary">Add Domain</button>
+      </div>
+    </section>
+
+    <section class="settings-section">
+      <div class="section-header">
+        <h2>Email Address Highlighting</h2>
+        <p class="section-description">Highlight emails from specific addresses</p>
+      </div>
+      
+      <div id="recipient-list" class="rule-list"></div>
+      
+      <div class="add-rule-form">
+        <input type="text" id="new-recipient" placeholder="user@example.com" class="rule-input">
+        <input type="color" id="new-recipient-color" value="#fff9c4" class="color-input">
+        <button id="add-recipient-btn" class="btn btn-primary">Add Email</button>
+      </div>
+    </section>
+
+    <section class="settings-section">
+      <div class="section-header">
+        <h2>Import / Export Settings</h2>
+      </div>
+      
+      <div class="import-export-controls">
+        <button id="export-btn" class="btn btn-secondary">Export Settings</button>
+        <button id="import-btn" class="btn btn-secondary">Import Settings</button>
+        <input type="file" id="import-file" accept=".json" style="display: none;">
+        <button id="reset-btn" class="btn btn-danger">Reset to Defaults</button>
+      </div>
+    </section>
+
+    <footer>
+      <p>Gmail Row Highlighter (Local) - All settings stored locally in your browser</p>
+    </footer>
+  </div>
+
+  <script src="localConfig.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
