@@ -135,10 +135,10 @@ Settings are stored in `chrome.storage.local` with the following structure:
 
 ## Differences from Original Version
 
-This local version differs from the original CloudHQ-based version:
+This local version differs from the original cloud-based version:
 
 ### Removed
-- CloudHQ backend integration
+- External backend integration
 - Remote configuration fetching
 - External authentication
 - Analytics/tracking
@@ -220,6 +220,3 @@ This is a local-only fork of the original GmailHL extension. Please refer to the
 
 For issues, questions, or feature requests, please open an issue on the GitHub repository.
 
-## Credits
-
-Based on the original Gmail Row Highlighter by CloudHQ, reimplemented as a local-only version with no external dependencies.
