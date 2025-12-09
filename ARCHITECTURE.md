@@ -2,12 +2,12 @@
 
 ## Overview
 
-This is a local-only fork of GmailHL that stores all configuration in `chrome.storage.local` and works completely offline without any CloudHQ dependencies.
+This is a local-only fork of GmailHL that stores all configuration in `chrome.storage.local` and works completely offline without any external dependencies.
 
 ## Key Differences from Original
 
 ### Removed Dependencies
-- CloudHQ backend integration
+- External backend integration
 - Remote configuration fetching
 - External authentication
 - Analytics/tracking
